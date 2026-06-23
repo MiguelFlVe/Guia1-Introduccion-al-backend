@@ -56,11 +56,12 @@
 
 - localhost:3000/
 
-
+<img width="453" height="165" alt="image" src="https://github.com/user-attachments/assets/9d9b5170-7d71-4e1b-a365-8bc6e9d14408" />
 
 - localhost:3000/aprendices
 
-
+<img width="460" height="408" alt="image" src="https://github.com/user-attachments/assets/22e438a5-d9f6-4a21-8f99-04df65e655b3" />
 
 - localhost:3000/programas
 
+<img width="462" height="408" alt="image" src="https://github.com/user-attachments/assets/a19f8a4f-51f0-4546-998c-f16ded128d9d" />
